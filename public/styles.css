@@ -1,0 +1,122 @@
+
+
+body{
+    background-color: #B5BCFF;
+    margin:0; /* Quita el margen por defecto del navegador */
+    padding:0;/* Quita el relleno por defecto */
+    padding-top:60px;/* Espacio superior para evitar solapamiento con el mensaje */
+    font-family: 'Poppins', sans-serif;/* Define la fuente de texto (moderna y legible) */
+    color:#fff;/* Texto blanco para buen contraste */
+    display: flex;/* Usa flexbox para centrar el contenido */
+    justify-content: center;/* Centra horizontalmente el contenido */
+    align-items: top;/* Centra verticalmente el contenido */
+    min-height:80vh;/* Asegura que el body ocupe toda la altura de la ventana */
+}
+
+.form-section{
+    background-color: #B5BCFF;/* Fondo ligeramente más claro que el body */
+    padding: 30px;/* Espaciado interno (relleno) para separar el contenido del borde */
+    border-radius: 20px;/* Bordes redondeados */
+    box-shadow: 0 0 15px rgba(0,0,0,1); /* Sombra suave para resaltar el contenedor */
+    width:70%;/* Ocupa el 90% del ancho de la pantalla (en móviles) */
+    max-width:500px;/* Limita el ancho máximo en pantallas grandes */
+    text-align: center; /* Centra el texto y elementos dentro */
+    margin-top: 20px
+}
+
+.app-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+   /* text-shadow: 0 0 5px #ffffff;*/
+}
+
+label {
+    display: block;
+    margin-bottom: 1px;
+    margin-top: 8px;
+    font-weight: bold;
+    color: #ffffff;
+    text-align:justify
+    
+    
+}
+
+select,
+textarea,
+input {
+    width: 95%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 1rem;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.5);
+   
+}
+
+select:focus
+textarea:focus,
+input:focus{
+    outline:none;
+    box-shadow: 0 0 5px #ffffff
+}
+
+select{
+    width: 99%;
+}
+.igoZerbitzarira,
+.jaitsiZerbitzaritik,
+.ezabatu,
+.gehituMisioa {
+    background-color: #B5BCFF;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 60%;
+    margin-top: 20px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.igoZerbitzarira:hover,
+.jaitsiZerbitzaritik:hover,
+.ezabatu:hover,
+.gehituMisioa:hover{
+    background-color: #ffffff
+}
+
+#mision-container {
+    background-color: #B5BCFF;
+    padding: 0px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 1);
+    width: auto;
+    justify-content:center;
+    min-width: 560px;
+    
+    max-height: 710px;      /* Ajusta según tu diseño */
+    overflow-y: auto;       /* Scroll vertical */
+    display: block;
+
+    margin-top: 20px;
+    margin-left: 50px;
+
+}
+table th, td{
+    padding: 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.5);
+    white-space: nowrap;
+}
+table{
+    margin: 0 auto;
+}
+
+
+table tr:last-child td {
+    border-bottom: none; /* Quita el borde inferior */
+}
